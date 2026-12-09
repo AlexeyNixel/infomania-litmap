@@ -11,7 +11,16 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      htmlAttrs: { lang: 'ru' }
+      htmlAttrs: { lang: 'ru' },
+      script: [
+        {
+          'defer': true,
+          'src': 'https://metric.infomania.ru/script.js',
+          'data-website-id': 'a6fa42c2-7c25-48a9-ace6-53fead54dabf',
+          // считать только прод, без localhost
+          'data-domains': 'infomania.ru'
+        }
+      ]
     }
   },
 
